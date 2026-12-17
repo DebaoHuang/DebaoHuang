@@ -15,7 +15,7 @@
 <h2>👀 Follow me</h2>
 
 <p style="text-align:center">
-  <a href="https://debaohuang.github.io/" target="_blank"><img alt="Homepage" src="https://img.shields.io/badge/website-00b2d2.svg?style=for-the-badge&logo=About.me&logoColor=white" /></a>
+  <a href="https://debaohuang.com/" target="_blank"><img alt="Homepage" src="https://img.shields.io/badge/website-00b2d2.svg?style=for-the-badge&logo=About.me&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/debao-huang" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a> 
   <a href="https://scholar.google.com/citations?user=OkHkN_kAAAAJ&hl=en&oi=ao" target="_blank"><img alt="Google Scholar" src="https://img.shields.io/badge/Scholar-4285F4?&style=for-the-badge&logo=googlescholar&logoColor=white" /></a> 
 </p>
